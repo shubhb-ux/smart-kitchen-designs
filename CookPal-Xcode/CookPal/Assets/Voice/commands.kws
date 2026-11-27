@@ -1,0 +1,18 @@
+show my groceries /1e-20/
+open groceries /1e-20/
+buy groceries /1e-10/
+groceries /1e-15/
+show recipes /1e-20/
+show my recipes /1e-20/
+go home /1e-20/
+go to home /1e-20/
+show appliances /1e-20/
+show my appliances /1e-20/
+open oven controls /1e-20/
+show my routine /1e-20/
+next step /1e-20/
+previous step /1e-20/
+read this step /1e-20/
+call for help /1e-20/
+go back /1e-20/
+start timer /1e-20/
